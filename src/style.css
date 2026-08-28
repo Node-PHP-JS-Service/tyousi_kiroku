@@ -1,0 +1,31 @@
+canvas {
+  width: 100%;
+  height: 360px;
+}
+
+#bodytyousi {
+  border: 2px solid #499649;
+}
+
+#kokorotyousi {
+  border: 2px solid #cd318f;
+}
+
+#tyousicharts {
+  display: flex;
+}
+
+#tyousicharts h3 {
+  text-align: center;
+  margin: 0 auto;
+}
+
+table {
+  border-collapse: collapse;
+}
+table td {
+  border: 1px solid;
+}
+table th {
+  border: 1px solid #040025;
+}
