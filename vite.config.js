@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/tyousi_kiroku/',
+  base: '/tyousi_kiroku/'
 })
